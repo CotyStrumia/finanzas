@@ -12,7 +12,7 @@ Aplicación web bimoneda (ARS / USD) y multiusuario para la gestión de finanzas
   - DolarApi.com (`https://dolarapi.com/v1/dolares/bolsa`) para cotización del Dólar MEP.
   - Yahoo Finance API (`.BA`) para cotizaciones de CEDEARs, acciones y bonos.
   - CoinGecko API para criptomonedas.
-- **Despliegue**: Vercel (Serverless / Edge Functions).
+- **Despliegue**: Netlify, vía `@netlify/plugin-nextjs` (soporte oficial para App Router) y `netlify.toml` en la raíz.
 
 ### Variables de entorno
 - `TURSO_DATABASE_URL`, `TURSO_AUTH_TOKEN` — conexión a la base Turso.
@@ -49,6 +49,7 @@ my-finance-app/
 │   └── finance.ts                # Interfaces de TypeScript
 ├── turso/
 │   └── schema.sql                # DDL de la base Turso/SQLite
+├── netlify.toml                  # Config de build/publish y plugin @netlify/plugin-nextjs
 ```
 
 ## 4. Modelo de Datos (Turso / SQLite)
